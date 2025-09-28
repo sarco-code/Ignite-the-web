@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro'yxatdan o'tish - Eco Life Hacks</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="registration-container">
+        <div class="registration-card">
+            <!-- Orqa fon uchun ekologik ikonka -->
+            <div class="eco-background">
+                <div class="eco-icon">🌱</div>
+            </div>
+            
+            <!-- Forma qismi -->
+            <div class="form-section">
+                <!-- Yopish tugmasi -->
+                <button class="close-btn" onclick="closeModal()">×</button>
+                
+                <!-- Sarlavha -->
+                <div class="header">
+                    <h2>Yangi hisob yaratish</h2>
+                    <p>Eko maslahatlar va yangiliklardan xabardor bo'ling</p>
+                </div>
+
+                <!-- Registratsiya formasi -->
+                <form class="registration-form" id="registrationForm">
+                    <!-- Ism familya -->
+                    <div class="form-group">
+                        <label for="fullName">Ism va Familya</label>
+                        <input 
+                            type="text" 
+                            id="fullName" 
+                            name="fullName" 
+                            placeholder="Aliyev Ali"
+                            required
+                        >
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email manzil</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="example@mail.com"
+                            required
+                        >
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <!-- Parol -->
+                    <div class="form-group password-group">
+                        <label for="password">Parol</label>
+                        <div class="password-input-container">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                placeholder="Kamida 8 ta belgi"
+                                required
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePasswordVisibility('password')">
+                                👁️
+                            </button>
+                        </div>
+                        <span class="error-message" id="passwordError"></span>
+                    </div>
+
+                    <!-- Parolni tasdiqlash -->
+                    <div class="form-group password-group">
+                        <label for="confirmPassword">Parolni tasdiqlash</label>
+                        <div class="password-input-container">
+                            <input 
+                                type="password" 
+                                id="confirmPassword" 
+                                name="confirmPassword" 
+                                placeholder="Parolni qayta kiriting"
+                                required
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePasswordVisibility('confirmPassword')">
+                                👁️
+                            </button>
+                        </div>
+                        <span class="error-message" id="confirmError"></span>
+                    </div>
+
+                    <!-- Shartlar -->
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">
+                            Men <a href="#" class="link">foydalanish shartlari</a> va 
+                            <a href="#" class="link">maxfiylik siyosati</a> bilan tanishdim va roziman
+                        </label>
+                        <span class="error-message" id="termsError"></span>
+                    </div>
+
+                    <!-- Yangiliklar -->
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        <label for="newsletter">
+                            Eco Life Hacks yangiliklari va maslahatlarini email orqali olishni xohlayman
+                        </label>
+                    </div>
+
+                    <!-- Submit tugmasi -->
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Hisob yaratish</span>
+                        <div class="loading-spinner" style="display: none;"></div>
+                    </button>
+
+                    <!-- Login havolasi -->
+                    <div class="login-link">
+                        <p>Allaqachon hisobingiz bormi? <a href="#" class="link">Tizimga kirish</a></p>
+                    </div>
+                </form>
+
+                <!-- Ajratuvchi chiziq -->
+                <div class="divider">
+                    <span>yoki</span>
+                </div>
+
+                <!-- Ijtimoiy tarmoqlar -->
+                <div class="social-login">
+                    <button class="social-btn google-btn">
+                        <span class="social-icon">🔍</span>
+                        Google bilan davom etish
+                    </button>
+                    <button class="social-btn facebook-btn">
+                        <span class="social-icon">👤</span>
+                        Facebook bilan davom etish
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Muvaffaqiyatli registratsiya modali -->
+        <div class="success-modal" id="successModal">
+            <div class="success-content">
+                <div class="success-icon">✅</div>
+                <h3>Tabriklaymiz!</h3>
+                <p>Hisobingiz muvaffaqiyatli yaratildi. Tasdiqlash xabari email manzilingizga yuborildi.</p>
+                <button class="success-btn" onclick="closeSuccessModal()">Davom etish</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
